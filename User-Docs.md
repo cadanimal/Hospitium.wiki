@@ -1,11 +1,17 @@
 Hospitium User Docs
-====
+
 
 This is a guide to getting started with Hospitium.
+
+Sign Up
+====
 
 First sign up for an account by clicking sign up on the homepage.
 
 After signing up you will be redirected to the homepage. In the top right corner should now be a link to _Admin_. Click to go to the dashboard. (you can alternativly type /admin into the url)
+
+Initial Setup
+====
 
 Now in the dashboard you can begin to create data for your rescue. 
 
