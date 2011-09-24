@@ -35,3 +35,18 @@ Again click _Add new_ and fill out the form. Make sure to tie the species to you
 After creating your needed species you can add any _Animal Colors_ you want. Follow the navigation link and click _Add new_ fill out the color and organization like you did with species. Hit _Save_ when done.
 
 Now you can add new _Animals_ to your _Organization_. Click the _Add new_ button on the animal page and fill in the required information. Each field is label if it is required or optional. Some like _Shelter_ will have blank drop downs at this point. You can always click the _Create_ links next to drop downs to add one in a pop-up. This makes it easy to add an option you may have forgot without having to leave the page.
+
+After this you can create any other info you want by following similar steps. Please see the documentation on each type of data.
+
+Animal Fields
+====
+
+This is a detailed explanation of each field seen when creating or modifying animals.
+
+**Name** is the name of your animal. This is required.
+
+**Previous Name** this is any name the animal may have had when they were relinquished to your rescue. This is optional.
+
+**Status** is a drop down of options on the current status of the animal. Options include {Adoptable, New Intake, Sanctuary, Sick, Deceased, Adopted, and Foster Care}. This is a required field.
+
+**Public** by checking this box you agree to list this animal on the sites _Adopt and Animal_ listing page. This is optional. 
