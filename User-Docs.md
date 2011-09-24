@@ -39,6 +39,28 @@ Now you can add new _Animals_ to your _Organization_. Click the _Add new_ button
 
 After this you can create any other info you want by following similar steps. Please see the documentation on each type of data.
 
+Organization Fields
+====
+Organizations are the core of Hospitium. Organizations allow data to organized and hidden from other people. Add only users you trust to manage your shelter. Organizations are the only information that is required to be entered into Hospitium. 
+
+**Name** is the name of your organization. These are unique in each instance of Hospitium. This is required.
+
+**Phone number** is the main phone number of the organization. This is optional.
+
+**Address** is the street address of the organization. This is required.
+
+**City** the city the organization. This is required.
+
+**State** the state the organization is in. This is required.
+
+**Zip code** the zip code of the organization. This is required. 
+
+**Email** the main email of the organization. This is optional.
+
+**Website** the website of the organization. This is required.
+
+**Users** the users that belong the the organization. These users have the ability to manage the organization and every thing that belongs to it like animals. Select users from the left list. Click the right arrow in the middle to add them to the organization. To remove select the user in the right list and click the left arrow in the middle.
+
 Animal Fields
 ====
 
