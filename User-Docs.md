@@ -30,4 +30,8 @@ Starting To Add Animals
 
 To start lets create a list of species our rescue deals with. Go to the navigation on the right hand side and click species.
 
-Again click _Add new_ and fill out the form. Make sure to tie the species to your _Organization_.
+Again click _Add new_ and fill out the form. Make sure to tie the species to your _Organization_. Hit _Save_ when done.
+
+After creating your needed species you can add any _Animal Colors_ you want. Follow the navigation link and click _Add new_ fill out the color and organization like you did with species. Hit _Save_ when done.
+
+Now you can add new _Animals_ to your _Organization_. Click the _Add new_ button on the animal page and fill in the required information. Each field is label if it is required or optional. Some like _Shelter_ will have blank drop downs at this point. You can always click the _Create_ links next to drop downs to add one in a pop-up. This makes it easy to add an option you may have forgot without having to leave the page.
