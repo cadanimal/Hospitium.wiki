@@ -49,4 +49,14 @@ This is a detailed explanation of each field seen when creating or modifying ani
 
 **Status** is a drop down of options on the current status of the animal. Options include {Adoptable, New Intake, Sanctuary, Sick, Deceased, Adopted, and Foster Care}. This is a required field.
 
-**Public** by checking this box you agree to list this animal on the sites _Adopt and Animal_ listing page. This is optional. 
+**Public** by checking this box you agree to list this animal on the sites _Adopt an Animal_ listing page. This is optional. 
+
+**Species** is a drop down of species belonging to organizations that the user belongs to. This is required.
+
+**Spay neuter** this is a drop down with a yes or no option. This is required.
+
+**Biter** refers to if there is a known issue with this animal biting or being aggressive. This is a drop down with a yes or no option. This is required.
+
+**Date of intake** is the date the animal was taken in by the rescue. Click in the field to see a date picker. Select the date from the calendar.  This is required.
+
+**Date of well check** is the date of the first vet appointment the animal received. Click in the field to see a date picker. Select the date from the calendar. This is optional.
