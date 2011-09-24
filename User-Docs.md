@@ -60,3 +60,19 @@ This is a detailed explanation of each field seen when creating or modifying ani
 **Date of intake** is the date the animal was taken in by the rescue. Click in the field to see a date picker. Select the date from the calendar.  This is required.
 
 **Date of well check** is the date of the first vet appointment the animal received. Click in the field to see a date picker. Select the date from the calendar. This is optional.
+
+**Organization** is a dropdown of organizations the user belongs to. This is required.
+
+**Shelter** is the shelter the animal may have come from. This is optional.
+
+**Special needs** is a text box for any special needs the animal may have. You could also you this for notes about the animal. This is optional.
+
+**Diet** is a text box for any special diet requirements the animal may have. This is optional.
+
+**Adopted date** if the animal is adopted put the date here. Click in the field to see a date picker. Select the date from the calendar. This is optional.
+
+**Deceased** if the animal is deceased put the date here. Click in the field to see a date picker. Select the date from the calendar. This is optional.
+
+**Deceased reason** put any known reasons of death here. This is optional.
+
+**Image** upload an image of the animal. Click _Choose File_ and select the image. (jpeg/png allowed) This is optional. 
