@@ -101,3 +101,12 @@ This is a detailed explanation of each field seen when creating or modifying ani
 **Deceased reason** put any known reasons of death here. This is optional.
 
 **Image** upload an image of the animal. Click _Choose File_ and select the image. (jpeg/png allowed) This is optional. 
+
+Species Fields
+====
+
+Species are the high level grouping of animal types. Go as granular as you want. Create one as simple as "Dog" or create one for each breed. 
+
+**Name** is the name of the species. This is required.
+
+**Organization** is a dropdown containing organizations you belong to. This is required.
