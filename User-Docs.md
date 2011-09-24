@@ -41,6 +41,8 @@ After this you can create any other info you want by following similar steps. Pl
 Animal Fields
 ====
 
+Animals are the main part of tracking shelter animals. They belong to organizations and can have other attributes like species and colors.
+
 This is a detailed explanation of each field seen when creating or modifying animals.
 
 **Name** is the name of your animal. This is required.
