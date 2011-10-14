@@ -1,6 +1,6 @@
 Hospitium User Docs
 
-[http://hospitium.heroku.com/](http://hospitium.heroku.com/)
+[http://hospitium.co/](http://hospitium.co/)
 
 This is a guide to getting started with Hospitium.
 
