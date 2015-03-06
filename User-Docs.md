@@ -1,1 +1,0 @@
-[New user docs here](https://hospitium.tenderapp.com/kb).
