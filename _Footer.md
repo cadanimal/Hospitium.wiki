@@ -1,1 +1,1 @@
-[cadanimal.github.io](http://cadanimal.github.io) ‒ Participe!
+[cadanimal.github.io](http://cadanimal.github.io) colaborando com abrigos de animais e suas redes. Participe!
